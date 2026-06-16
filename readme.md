@@ -95,3 +95,7 @@ Query Latency Minimization: Decoupling embedding storage from generative models 
 Deterministic Cost Structure: Bypasses usage pricing metrics, unlocking infinite scaling for internal applications at zero incremental operational expenditure.
 
 
+<img width="1581" height="455" alt="image" src="https://github.com/user-attachments/assets/32abe944-2375-407f-b25c-c5157fccdf4e" />
+
+<img width="1575" height="700" alt="image" src="https://github.com/user-attachments/assets/046cbca4-4971-4f2c-8179-6e3bea370fee" />
+
